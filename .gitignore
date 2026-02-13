@@ -1,0 +1,25 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform lock file (optional but recommended to commit)
+# If working in team, comment next line
+# .terraform.lock.hcl
+
+# Variables (sensitive)
+*.tfvars
+*.tfvars.json
+
+# CLI config files
+.terraformrc
+terraform.rc
+
+# OS files
+.DS_Store
+Thumbs.db
